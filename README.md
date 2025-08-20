@@ -1,10 +1,10 @@
 # Olá, eu sou o André de Oliveira da Cruz! 👋
 
-<a href="https://www.linkedin.com/in/seu-linkedin-aqui" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+<a href="https://www.linkedin.com/in/andre-cruz13/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 
 ## 👨‍💻 Sobre Mim
 
-Sou um Desenvolvedor de Software em transição de carreira, vindo da área da Advocacia. Minha paixão é utilizar a tecnologia, especialmente o ecossistema **.NET/C#**, para criar soluções eficientes e resolver problemas complexos.
+Desenvolvedor de Software em transição de carreira, com background na área Jurídica (Advogacia). Atualmente desenvolvo aplicações utilizando o ambiente .NET, onde busco construir soluções eficientes para problemas de negócio.
 
 Minha experiência jurídica me proporcionou uma base sólida em **raciocínio lógico**, **atenção a detalhes** e uma habilidade natural para **estruturar e resolver problemas**, competências que aplico diariamente. Atualmente, estou aprofundando meus conhecimentos em desenvolvimento web com Javascript, HMTL e CSS através do programa **Oracle Next Education (ONE)**.
 
