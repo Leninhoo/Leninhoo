@@ -9,8 +9,7 @@ Desenvolvedor de Software em transição de carreira, com background na área Ju
 Minha experiência jurídica me proporcionou uma base sólida em **raciocínio lógico**, **atenção a detalhes** e uma habilidade natural para **estruturar e resolver problemas**, competências que aplico diariamente. Atualmente, estou aprofundando meus conhecimentos em desenvolvimento web com Javascript, HMTL e CSS através do programa **Oracle Next Education (ONE)**.
 
 - 🔭 Atualmente trabalhando em projetos pessoais para solidificar meus conhecimentos em desenvolvimento.
-- 🌱 Aprofundando meus estudos e boas práticas de desenvolvimento**.
--  transitioned De **Advogado** para **Desenvolvedor de Software**.
+- 🌱 Aprofundando meus estudos e boas práticas de desenvolvimento.
 - 📫 Como me encontrar: **LinkedIn**.
 
 ---
